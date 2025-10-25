@@ -1,0 +1,42 @@
+<resources>
+    <!-- Pet Detail Strings -->
+    <string name="pet_title_hint">Enter title for sighting.</string>
+    <string name="pet_address_hint">Enter address.</string>
+    <string name="pet_breed_hint">Enter breed</string>
+    <string name="pet_colour_hint">Enter colour</string>
+    <string name="pet_title_label">Title</string>
+    <string name="pet_details_label">Details</string>
+<!--  Pet Status Strings  -->
+    <string name="pet_status_seen_label">Seen</string>
+    <string name="pet_status_found_label">Found</string>
+    <string name="pet_status_returned_label">Returned</string>
+
+    <string name="new_pet_sighting">New Pet Sighting</string>
+    <string name="delete_pet_sighting">Delete Sighting</string>
+    <string name="pet_report_text">Send Pet Sighting Report</string>"
+<!--  Sighting Report -->
+    <string name="pet_sighting_report"> %1$s: %2$s.\n Time: %3$s\n Address: %4$s\n Date: %5$s\n
+         Species: %6$s\n Colour: %7$s\n Breed: %8$s\n Coordinates: %9$s\n
+    </string>
+    <string name="pet_sighting_report_solved">This sighting is solved</string>
+    <string name="pet_sighting_report_unsolved">This sighting is unsolved</string>
+    <string name="pet_sighting_report_unspecified">unspecified</string>
+    <string name="pet_sighting_report_breed">The breed is %s.</string>
+    <string name="pet_sighting_report_subject">PetPatrol Sighting Report</string>
+    <string name="send_report">Send Pet Sighting report via</string>
+<!--  Location/Maps  -->
+    <string name="location_text">Lat: %1$f, Long: %2$f</string>
+    <string name="location_prompt">No location available</string>
+    <string name="gps_button_text">Get GPS</string>
+    <string name="map_button_text">Open Map</string>
+    <string name="title_activity_maps">MapsActivity</string>
+<!--  Pet Species  -->
+    <string name="species_dog">Dog</string>
+    <string name="species_cat">Cat</string>
+    <string name="species_bird">Bird</string>
+    <string name="species_other">Other</string>
+<!--  Other Strings  -->
+    <string name="help_list">Help</string>
+    <string name="app_name">PetPatrol</string>
+
+</resources>
